@@ -1,0 +1,20 @@
+import numpy as np
+arr =np.zeros((3,2))
+print(arr)
+arr1=np.ones((2,4))
+print(arr1)
+arr2 = [[12,13,15],[14,78901,45,2]]
+qq=np.median(arr2)
+
+print(qq)
+b= np.var(arr1)
+print(b)
+c=np.std(arr2)
+d =  np.var(arr2)
+ab = np.mean(arr2)
+print(c,d,ab)
+z =np.random.default_rng(1234)
+s=z.uniform(-1,1.05,555)
+print(s)
+q = np.random.normal(0,10555,555)
+print(q)
